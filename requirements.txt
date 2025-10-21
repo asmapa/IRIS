@@ -1,0 +1,20 @@
+# Text-to-Speech
+pyttsx3==2.90
+
+# Speech-to-Text
+SpeechRecognition==3.11.0
+pyaudio==0.2.13
+
+# OCR
+pytesseract==0.3.11
+opencv-python==4.8.1.78
+Pillow==10.0.1
+
+# Object Detection (YOLOv5)
+torch==2.9.0+cpu
+torchvision==0.17.0+cpu
+torchaudio==2.0.2+cpu
+matplotlib==3.7.2
+
+# Other dependencies
+numpy==1.26.0
